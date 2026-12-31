@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://meowmeow24-ds.github.io/portfolio/sitemap.xml
